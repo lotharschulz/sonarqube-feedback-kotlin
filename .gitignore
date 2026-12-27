@@ -1,0 +1,61 @@
+# Gradle
+.gradle/
+build/
+!src/**/build/
+
+# Kotlin
+.kotlin/
+*.class
+*.hprof
+hs_err_pid*
+replay_pid*
+
+# Packages
+*.jar
+*.war
+*.ear
+!gradle/wrapper/gradle-wrapper.jar
+
+# IntelliJ IDEA / Android Studio
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+!src/**/out/
+
+# Eclipse / VS Code
+.classpath
+.project
+.settings/
+bin/
+!src/**/bin/
+.vscode/
+
+# SonarQube
+.scannerwork/
+.sonar/
+
+# Local configuration and secrets
+local.properties
+.env
+.env.*
+!.env.example
+
+# Claude Code local state
+.claude/settings.local.json
+.claude/autoharness/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# claude
+.claude/autoharness/
+
+# Temporary files
+BLOG_DRAFT.md
+*.tmp

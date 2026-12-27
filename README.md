@@ -55,19 +55,3 @@ Ask in the prompt, or put the request in a project `CLAUDE.md`:
 
 This starts a fresh scan, which the hook does not do. It is a request, though: the agent
 can skip it. The hook catches what remains in the result files.
-
-### CI (not set up yet)
-
-Run a fresh scan for each push and fail the build on findings:
-
-```bash
-bash sonar-fetch.sh --scan && bash sonar-check.sh
-```
-
-Store `SONAR_TOKEN` as a CI secret, and make the check required so that code with
-findings cannot be merged. This takes minutes instead of seconds, but does not depend on
-an agent or a local scan. The agent does not see the result by itself: pass it the build
-log, or fetch the findings with `bash sonar-fetch.sh`.
-
-SonarQube Community Build has no branch or pull request analysis. Every scan updates the
-same project, so scans of different branches overwrite each other.

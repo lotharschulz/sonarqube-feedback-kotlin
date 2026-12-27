@@ -35,6 +35,9 @@ bin/
 # SonarQube
 .scannerwork/
 .sonar/
+/measures.json
+/issues.json
+/ce-task.json
 
 # Local configuration and secrets
 local.properties
@@ -44,6 +47,7 @@ local.properties
 
 # Claude Code local state
 .claude/settings.local.json
+.claude/gate/
 .claude/autoharness/
 
 # Logs
@@ -59,3 +63,9 @@ Thumbs.db
 # Temporary files
 BLOG_DRAFT.md
 *.tmp
+
+# sonar files
+measures.json
+issues.json
+ce-task.json
+.scannerwork/

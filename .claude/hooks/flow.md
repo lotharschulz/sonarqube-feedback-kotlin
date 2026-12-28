@@ -1,4 +1,6 @@
-# Greenfield flow: always run everything
+# Flow: always check everything on Stop hook
+
+run all 4 steps of verify.sh on every Stop hook
 
 ```mermaid
 flowchart LR
